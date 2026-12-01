@@ -1,0 +1,19 @@
+{
+  "name": "@actantbot/privacy-gateway-reference",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Reference implementation for reversible privacy tokenization around WorkDesk model calls.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test src/*.test.ts",
+    "check": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=22.6.0"
+  }
+}
