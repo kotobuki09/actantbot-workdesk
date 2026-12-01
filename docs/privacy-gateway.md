@@ -32,6 +32,10 @@ The default local detectors cover common high-confidence sensitive shapes:
 
 Detection is not a guarantee that all sensitive information has been found. Multilingual names, addresses, free-form confidential business data, OCR content, images, and low-context identifiers need additional local detectors, product-level data classification, or human approval boundaries.
 
+The reference also includes `createVietnameseSensitiveSpanDetector` in `src/vietnamese-sensitive-data.ts`. It covers Vietnamese mobile number formats plus context-qualified national identity numbers, tax codes, bank account numbers, and one-time codes. Bare numeric strings are intentionally not classified as bank/tax/OTP data without nearby Vietnamese or English context. The detector does not claim reliable Vietnamese name or address recognition.
+
+`src/privacy-leakage-eval.test.ts` is a seed leakage corpus. It checks that synthetic canaries do not reach the protected provider payload, repeated values remain coherent, exact known placeholders rehydrate, credential-shaped metadata is protected, and hallucinated typed placeholders fail closed. It is executable evidence for the integration contract, not yet a statistically meaningful precision/recall benchmark.
+
 ## TypeScript integration contract
 
 A server-side adapter should use `invokeModelWithPrivacy` around the outermost non-streaming provider call:
@@ -103,7 +107,7 @@ npm ci
 npm run check
 ```
 
-The check runs TypeScript typechecking and 16 unit tests covering tokenization, exact rehydration, repeated values, scope refusal, expiry, credential-shaped object keys, private-key blocks, checksum validation, custom detectors, hallucinated placeholders, and vault cleanup.
+The check runs TypeScript typechecking and 27 unit tests covering tokenization, exact rehydration, repeated values, scope refusal, expiry, credential-shaped object keys, private-key blocks, checksum validation, custom detectors, Vietnamese numeric identifiers, leakage-corpus canaries, hallucinated placeholders, and vault cleanup.
 
 ## Deployment boundary
 
