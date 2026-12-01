@@ -18,3 +18,13 @@ jobs:
         run: ./scripts/check-public-surface.ps1
       - name: Parse the reference Compose file
         run: docker compose -f deploy/docker-compose.reference.yml --env-file deploy/.env.example config
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: reference/privacy-gateway/package-lock.json
+      - name: Check the privacy gateway reference
+        working-directory: reference/privacy-gateway
+        run: |
+          npm ci
+          npm run check

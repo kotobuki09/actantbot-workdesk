@@ -20,4 +20,12 @@ pwsh -File scripts/check-public-surface.ps1
 docker compose -f deploy/docker-compose.reference.yml --env-file deploy/.env.example config
 ```
 
+When changing the privacy gateway reference, also run its executable checks.
+
+```bash
+cd reference/privacy-gateway
+npm ci
+npm run check
+```
+
 The Compose check confirms that the reference file parses. It does not prove that placeholder images or external identity configuration are available.

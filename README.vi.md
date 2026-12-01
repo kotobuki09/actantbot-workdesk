@@ -28,7 +28,7 @@
 
 WorkDesk là portal self-hosted cho nhóm ActantBot. Portal có bốn bot chuyên biệt cho hướng dẫn IT, tiếp nhận sự cố bảo mật, yêu cầu quyền truy cập, và tri thức vận hành. ActantOS kernel kiểm tra các thao tác ghi theo policy, ký quyết định, và lưu receipt có thể audit.
 
-Repo này là bộ tài liệu bàn giao cho operator. Repo chỉ chứa hướng dẫn deploy, mẫu cấu hình, kiến trúc, vận hành, xử lý lỗi, và ảnh giao diện hiện tại. Repo không chứa source code WorkDesk, dữ liệu khách hàng, tài khoản lab, hoặc secret production.
+Repo này là bộ tài liệu bàn giao cho operator. Repo chứa hướng dẫn deploy, mẫu cấu hình, kiến trúc, vận hành, xử lý lỗi, ảnh giao diện hiện tại, và reference implementation cho privacy gateway phía model. Repo không chứa production source code WorkDesk, dữ liệu khách hàng, tài khoản lab, hoặc secret production.
 
 ## Bắt đầu
 
@@ -36,6 +36,7 @@ Repo này là bộ tài liệu bàn giao cho operator. Repo chỉ chứa hướn
 - [Architecture](docs/architecture.md) mô tả ranh giới dịch vụ.
 - [Operations guide](docs/operations.md) mô tả health check, backup, nâng cấp, và degraded mode.
 - [Troubleshooting](docs/troubleshooting.md) ghép triệu chứng với cách kiểm tra.
+- [Privacy gateway](docs/privacy-gateway.md) mô tả reference bảo vệ request gửi tới model và khôi phục response.
 - [ActantOS WorkDesk](https://actantos.com/platform/workdesk) giới thiệu sản phẩm và giao diện portal hiện tại.
 
 ## Liên kết hệ sinh thái
@@ -62,6 +63,10 @@ Người dùng đăng nhập qua OIDC. Portal gửi yêu cầu tới WorkDesk se
 ## Lưu ý an toàn
 
 Không mở PostgreSQL hoặc kernel ra internet. Không dùng credential trong file mẫu cho môi trường thật. Không bật development login trong production. Không đưa password, OTP, raw provider token, dữ liệu khách hàng, hoặc secret vào issue public.
+
+## Privacy gateway reference
+
+`reference/privacy-gateway` là implementation mẫu công khai, có unit test, cho việc thay sensitive values bằng typed placeholders theo tenant/request/session trước khi gửi tới model và chỉ khôi phục placeholder chính xác trong response. Đây là integration contract có thể sao chép vào server, không phải production server source. Đọc [Privacy gateway](docs/privacy-gateway.md) trước khi bật external hoặc self-hosted model adapter.
 
 Hướng dẫn tiếng Anh trong `README.md` và `docs/` là bản operator chính.
 

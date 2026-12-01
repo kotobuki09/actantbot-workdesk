@@ -72,3 +72,5 @@ flowchart TB
 The public Compose file is a production-shaped reference. It separates the WorkDesk database from the kernel database and keeps the kernel private. A local lab may use a different process layout, local Keycloak, or a no-op model adapter. Do not treat lab settings as production settings.
 
 The product can operate without an external AI service when the no-op adapter is selected. If an operator enables a self-hosted model adapter, keep that service on the private network and apply the same data boundary as the WorkDesk server.
+
+When any model adapter handles user content, the server-side adapter should apply the public privacy gateway reference in [`privacy-gateway.md`](privacy-gateway.md): tokenize sensitive values before model egress, keep the reversible mapping memory-only and request-scoped, restore only exact placeholders, and fail closed on unknown placeholders. This is data minimisation around the model boundary; it is not a policy approval or enforcement decision.
