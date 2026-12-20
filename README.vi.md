@@ -37,6 +37,7 @@ Repo này là bộ tài liệu bàn giao cho operator. Repo chứa hướng dẫ
 - [Operations guide](docs/operations.md) mô tả health check, backup, nâng cấp, và degraded mode.
 - [Troubleshooting](docs/troubleshooting.md) ghép triệu chứng với cách kiểm tra.
 - [Privacy gateway](docs/privacy-gateway.md) mô tả reference bảo vệ request gửi tới model và khôi phục response.
+- [Industry playbooks](docs/industry-playbooks.md) giới thiệu các ví dụ thiết lập cho văn phòng, tài chính, y tế và sản xuất; đây chưa phải chính sách sẵn sàng triển khai.
 - [ActantOS WorkDesk](https://actantos.com/platform/workdesk) giới thiệu sản phẩm và giao diện portal hiện tại.
 
 ## Liên kết hệ sinh thái

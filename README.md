@@ -46,6 +46,7 @@ This repository is the public handoff for operators. It contains deployment guid
 - [Operations guide](docs/operations.md) covers health checks, backups, upgrades, and degraded operation.
 - [Troubleshooting](docs/troubleshooting.md) maps common symptoms to checks.
 - [Privacy gateway](docs/privacy-gateway.md) defines the reversible model-request protection reference.
+- [Industry playbooks](docs/industry-playbooks.md) show example setups for office, finance, healthcare, and manufacturing teams.
 - [Vietnamese guide](README.vi.md) provides the same operator path in Vietnamese.
 - [ActantOS WorkDesk](https://actantos.com/platform/workdesk) shows the product and the current portal interface.
 
