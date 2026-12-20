@@ -28,3 +28,5 @@ jobs:
         run: |
           npm ci
           npm run check
+      - name: Check the industry playbook reference
+        run: node --test reference/industry-playbooks/playbooks.test.mjs

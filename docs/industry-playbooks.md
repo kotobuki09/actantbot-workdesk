@@ -6,6 +6,11 @@ policies, certified industry solutions, or evidence of a customer deployment.
 The application source, industry packs, and production images are not included
 in this public repository.
 
+For a small, dependency-free library that lists and retrieves structured
+versions of these examples, see the [industry playbook reference](../reference/industry-playbooks/README.md).
+It is illustrative data, not the production application, an auto-installable
+runbook pack, a policy, or a certified procedure.
+
 WorkDesk has an office runbook catalog and lab-tested vertical pack work for
 finance, healthcare, and manufacturing. Availability, content, and integration
 depend on the release supplied to the operator. Validate them in your own

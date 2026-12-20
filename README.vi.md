@@ -28,7 +28,7 @@
 
 WorkDesk là portal self-hosted cho nhóm ActantBot. Portal có bốn bot chuyên biệt cho hướng dẫn IT, tiếp nhận sự cố bảo mật, yêu cầu quyền truy cập, và tri thức vận hành. ActantOS kernel kiểm tra các thao tác ghi theo policy, ký quyết định, và lưu receipt có thể audit.
 
-Repo này là bộ tài liệu bàn giao cho operator. Repo chứa hướng dẫn deploy, mẫu cấu hình, kiến trúc, vận hành, xử lý lỗi, ảnh giao diện hiện tại, và reference implementation cho privacy gateway phía model. Repo không chứa production source code WorkDesk, dữ liệu khách hàng, tài khoản lab, hoặc secret production.
+Repo này là bộ tài liệu bàn giao cho operator. Repo chứa hướng dẫn deploy, mẫu cấu hình, kiến trúc, vận hành, xử lý lỗi, ảnh giao diện hiện tại, và các reference công khai cho privacy gateway và ví dụ industry playbook. Repo không chứa production source code WorkDesk, dữ liệu khách hàng, tài khoản lab, hoặc secret production.
 
 ## Bắt đầu
 
@@ -38,6 +38,7 @@ Repo này là bộ tài liệu bàn giao cho operator. Repo chứa hướng dẫ
 - [Troubleshooting](docs/troubleshooting.md) ghép triệu chứng với cách kiểm tra.
 - [Privacy gateway](docs/privacy-gateway.md) mô tả reference bảo vệ request gửi tới model và khôi phục response.
 - [Industry playbooks](docs/industry-playbooks.md) giới thiệu các ví dụ thiết lập cho văn phòng, tài chính, y tế và sản xuất; đây chưa phải chính sách sẵn sàng triển khai.
+- [Industry playbook reference](reference/industry-playbooks/README.md) cung cấp ví dụ có cấu trúc để liệt kê và truy xuất; đây không phải ứng dụng production hay gói runbook có thể cài đặt.
 - [ActantOS WorkDesk](https://actantos.com/platform/workdesk) giới thiệu sản phẩm và giao diện portal hiện tại.
 
 ## Liên kết hệ sinh thái

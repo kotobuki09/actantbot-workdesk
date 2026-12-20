@@ -37,7 +37,7 @@ The overview shows the current WorkDesk portal, the four ActantBot surfaces, and
 
 WorkDesk is a self-hosted portal for the ActantBot family. It gives employees four focused surfaces for approved IT guidance, private security intake, access requests, and operations knowledge. The ActantOS kernel evaluates write actions against policy, signs the decision, and records an auditable receipt.
 
-This repository is the public handoff for operators. It contains deployment guidance, configuration templates, architecture notes, operations procedures, current product screenshots, and a reference implementation for the model privacy gateway. It does not contain the production WorkDesk application source, customer data, lab credentials, or production secrets.
+This repository is the public handoff for operators. It contains deployment guidance, configuration templates, architecture notes, operations procedures, current product screenshots, and public references for the model privacy gateway and illustrative industry playbooks. It does not contain the production WorkDesk application source, customer data, lab credentials, or production secrets.
 
 ## Start here
 
@@ -47,6 +47,7 @@ This repository is the public handoff for operators. It contains deployment guid
 - [Troubleshooting](docs/troubleshooting.md) maps common symptoms to checks.
 - [Privacy gateway](docs/privacy-gateway.md) defines the reversible model-request protection reference.
 - [Industry playbooks](docs/industry-playbooks.md) show example setups for office, finance, healthcare, and manufacturing teams.
+- [Industry playbook reference](reference/industry-playbooks/README.md) lists and retrieves structured illustrative examples; it is not the production application or an installable runbook pack.
 - [Vietnamese guide](README.vi.md) provides the same operator path in Vietnamese.
 - [ActantOS WorkDesk](https://actantos.com/platform/workdesk) shows the product and the current portal interface.
 

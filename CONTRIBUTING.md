@@ -28,4 +28,11 @@ npm ci
 npm run check
 ```
 
+When changing the industry playbook reference or its source guidance, run
+its dependency-free tests from the repository root (Node.js 18 or newer).
+
+```bash
+node --test reference/industry-playbooks/playbooks.test.mjs
+```
+
 The Compose check confirms that the reference file parses. It does not prove that placeholder images or external identity configuration are available.
